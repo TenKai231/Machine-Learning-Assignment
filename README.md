@@ -145,3 +145,7 @@ Proyek analisis data *end-to-end* untuk mengeksplorasi faktor-faktor operasional
    * **XGBoost Regressor:** `MAE = 3.229 menit` | `RMSE = 4.082 menit` | `R² = 0.8111`
 
    * **HistGradientBoosting:** `MAE = 3.295 menit` | `RMSE = 4.161 menit` | `R² = 0.8038`
+
+
+## Preview Dashboard
+![Zomato Delivery Operations Dashboard](dashbord.png)
